@@ -1,0 +1,36 @@
+.dashboard-container {
+    background-color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.input-container {
+    padding: 10px;
+    margin: 20px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.main-heading {
+    font-family: "Roboto";
+}
+
+.nav-user{
+    text-decoration: none;
+    color: black;
+}
+
+.sorting-containers{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.boxes-container{
+    background-color: aqua;
+}
